@@ -1,0 +1,6 @@
+/.dist
+/.env
+/.sixth
+/my_index.faiss
+/my_index_docs.pkl
+/__pycache__
